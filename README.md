@@ -10,7 +10,7 @@ This project was developed as part of a Mobile Programming course to demonstrate
 
 ## Features
 
-* Add new tasks
+* Add new tasks 
 * Display saved tasks
 * Delete tasks
 * Local data storage using Room Database

@@ -58,14 +58,18 @@ This project demonstrates:
 * Implementing local storage in Android
 * Using RecyclerView
 * Managing background database operations
-* Applying Android Jetpack libraries
 
 ---
 
 ## Screenshots
 
+<img width="374" height="443" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/297b0b6f-4a75-4ae7-af53-d0b499749faa" />
 
+---
+## Author
 
+Aliakbar Mohammadi
 
 Mobile Programming Course Project
-<img width="374" height="443" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/297b0b6f-4a75-4ae7-af53-d0b499749faa" />
+
+
